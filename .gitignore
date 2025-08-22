@@ -1,0 +1,47 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de IDE
+*.iml
+.idea/
+*.classpath
+*.project
+*.settings/
+.vscode/
+
+# Archivos de compilación
+out/
+bin/
+
+# Archivos temporales
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# Reportes de pruebas
+cucumber-reports/
+surefire-reports/
+test-output/
+*.html
+*.json
+*.xml
+
+# Dependencias descargadas
+.mvn/
+.mvnw
+.mvnw.cmd
+
+# Archivos de Lombok generados
+lombok.config
+
+# Archivos de sistema operativo
+ehthumbs.db
+Desktop.ini
+
+# Archivos de cobertura
+*.exec
+jacoco.exec
+coverage/
